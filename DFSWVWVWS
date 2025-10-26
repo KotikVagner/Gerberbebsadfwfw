@@ -6344,7 +6344,7 @@ function Fatality.new(Window: Window)
 	return Fatal;
 end;
 
-function Fatality:Loader(Config: Fatality crack)
+function Fatality:Loader(Config: Loader)
 	Config = Config or {};
 	Config.Name = Config.Name or "FATALITY CRACK";
 	Config.Duration = Config.Duration or 3.5;
